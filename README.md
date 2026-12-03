@@ -21,7 +21,7 @@ Olá! Eu sou o **Dede** (ou `dedeitscute` / `Dedde076`).
 
 Quero seguir **Engenharia Informática / Engenharia Computacional** (talvez até dar o salto para fora ou explorar caminhos como o Brasil no futuro), sem nunca perder as raízes em Portugal 🇵🇹.
 
-* **Coisas sobre mim:** 🦊 Furry, 🏳️‍🌈 Gay, 🎨 Desenhista, 🤾‍♂️ Jogador de andebol (sub-18), e fã de hip-hop / batalha de rima / gaming (PC, Warframe, etc.).
+* **Coisas sobre mim:** 🦊 Furry, 🏳️‍🌈 Gay, 🎨 Desenhista, 🤾‍♂️ Jogador de andebol (sub-18), e fã de hip-hop & gaming (PC, Warframe, etc.).
 * **Filosofia:** Curioso, cético com rumores fáceis, e sempre a testar coisas na prática até funcionarem — seja código, sistemas ou ideias novas.
 
 ---
