@@ -51,6 +51,5 @@ Creative  :: Ilustração / Edição & mixagem / Estética & protótipos
 ### ★ Onde me contactar
 
 * 📧 **E-mail:** [dedeee.dev@gmail.com](mailto:dedeee.dev@gmail.com)
-* [![Meu Site](https://img.shields.io/badge/Meu%20Site-guns.lol%2Fdedeitscute-ff2e63?style=for-the-badge&logo=firefox&logoColor=white)](https://guns.lol/dedeitscute)
 * [![Twitter/X](https://img.shields.io/badge/Twitter%2FX-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Dedde076)
 * [![Instagram](https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/dedeitscute/)
