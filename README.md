@@ -18,7 +18,6 @@
 Olá! Eu sou o **Dede** (ou `dedeitscute` / `Dede07`).
 
 > Vivo em Portugal, a aprender programação, a mexer com gráficos, jogos, código e desenvolvimento, e a desenhar.
-
 > "Met a lot of people, but nobody feels like you"💙🩵
 
 * **Coisas sobre mim:** 🦊 Furry, 🏳️‍🌈 Gay, 🎨 Desenhista e 🤾‍♂️ Jogador de andebol (sub-18)
