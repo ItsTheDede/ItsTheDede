@@ -7,13 +7,13 @@
                                                 ╚═════╝ ╚══════╝╚═════╝ ╚══════╝
 ```
 
-### ★ Dede / dedeitscute ★
+### ✦ Dede / dedeitscute ✦
 
 *"a jogar andebol, a mexer em projetos e a imaginar ideias que nunca saem do rascunho..."*
 
 ---
 
-### ★ Quem / O que é esta criatura?
+### ✦ Quem / O que é esta criatura?
 
 Olá! Eu sou o **Dede** (ou `dedeitscute` / `Dedde076`).
 
@@ -26,7 +26,7 @@ Quero seguir **Engenharia Informática / Engenharia Computacional** (talvez até
 
 ---
 
-### ★ O que ando a construir com
+### ✦ O que ando a construir com
 
 ```text
 Languages :: JavaScript / HTML / Python / C / C++ / Java / SQL / CSS / PHP
@@ -39,7 +39,7 @@ Creative  :: Ilustração / Edição & mixagem / Estética & protótipos
 
 ---
 
-### ★ POV
+### ✦ POV
 
 1. **Aprender fazendo:** Ler teoria ajuda, mas quebrar coisas num ambiente de teste e descobrir o porquê ensina muito mais.
 2. **Ceticismo saudável:** Nem tudo o que aparece na internet é verdade ou lei — verificar fontes faz parte do processo.
@@ -48,13 +48,13 @@ Creative  :: Ilustração / Edição & mixagem / Estética & protótipos
 
 ---
 
-### ★ Boards
+### ✦ Boards
 
 ![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs?username=ItsTheDede&layout=compact&langs_count=9&theme=radical)
 
 ---
 
-### ★ Onde me contactar
+### ✦ Onde me contactar
 
 * 📧 **E-mail:** [dedeee.dev@gmail.com](mailto:dedeee.dev@gmail.com)
 * [![Twitter/X](https://img.shields.io/badge/Twitter%2FX-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Dedde076)
