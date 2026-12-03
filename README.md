@@ -15,27 +15,14 @@
 
 ### ✦ Quem / O que é esta criatura?
 
-Olá! Eu sou o **Dede** (ou `dedeitscute` / `Dedde076`).
+Olá! Eu sou o **Dede** (ou `dedeitscute` / `Dede07`).
 
 > Vivo em Portugal, a aprender programação, a mexer com gráficos, jogos, código e desenvolvimento, e a desenhar.
 
-Quero seguir **Engenharia Informática / Engenharia Computacional** (talvez até dar o salto para fora ou explorar caminhos como o Brasil no futuro), sem nunca perder as raízes em Portugal 🇵🇹.
+> "Met a lot of people, but nobody feels like you"💙🩵
 
-* **Coisas sobre mim:** 🦊 Furry, 🏳️‍🌈 Gay, 🎨 Desenhista, 🤾‍♂️ Jogador de andebol (sub-18), e fã de hip-hop & gaming (PC, Warframe, etc.).
-* **Filosofia:** Curioso, cético com rumores fáceis, e sempre a testar coisas na prática até funcionarem — seja código, sistemas ou ideias novas.
+* **Coisas sobre mim:** 🦊 Furry, 🏳️‍🌈 Gay, 🎨 Desenhista e 🤾‍♂️ Jogador de andebol (sub-18)
 
----
-
-### ✦ O que ando a construir com
-
-```text
-Languages :: JavaScript / HTML / Python / C / C++ / Java / SQL / CSS / PHP
-Focus     :: Jogos (LWJGL, Raylib, Java), projetos web, PAP/FCT, ponteiros/estruturas & exercícios de treino
-Tooling   :: Git / GitHub / VS Code / Terminal
-Creative  :: Ilustração / Edição & mixagem / Estética & protótipos
-```
-
-> Se achas que tudo tem de ser super sério e corporativo logo à primeira, provavelmente vamos discordar.
 
 ---
 
