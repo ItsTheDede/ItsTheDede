@@ -50,7 +50,7 @@ Creative  :: Ilustração / Edição & mixagem / Estética & protótipos
 
 ### ★ Boards
 
-![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs?username=Dede-c2&layout=compact&langs_count=9&theme=radical)
+![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs?username=ItsTheDede&layout=compact&langs_count=9&theme=radical)
 
 ---
 
