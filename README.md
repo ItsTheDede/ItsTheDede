@@ -12,8 +12,6 @@
 
 - Olá! Sou o **Dedeitscute** (mas podes chamar-me só **Dede**). Atualmente moro em Portugal, faço parte da comunidade furry e identifico-me como gay.
 
-      > Se quiseres falar comigo e saber mais sobre mim, vem conversar comigo no Discord: `dedeitscute`
-
 ---
 
 ## O que fazes?
@@ -26,5 +24,15 @@
 
 ## Linguagens mais utilizadas
 ![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs?username=ItsTheDede&layout=compact&langs_count=9&theme=tokyonight&hide_border=true)
+
+---
+
+## Onde me contactar
+
+- **Discord:** `dedeitscute`
+- **GitHub:** [ItsTheDede](https://github.com/ItsTheDede)
+- **E-mail:** `dedeee.dev@gmail.com`
+- **X:** [@seu_usuario](https://x.com/dedde076)
+- **Instagram:** [@seu_usuario](https://instagram.com/dedeitscute)
 
 ---
