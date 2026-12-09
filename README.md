@@ -14,3 +14,5 @@
   * 🇵🇹 Atualmente moro em Portugal (tenho planos de ir morar noutro país no futuro);
   * 🦊 Faço parte da comunidade furry;
   * 🏳️‍🌈 Identifico-me como gay.
+
+    > "met a lot a people but nobody feels like you"
