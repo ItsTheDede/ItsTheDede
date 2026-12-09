@@ -36,9 +36,9 @@
 
 [discord-badge]: https://img.shields.io/badge/Discord-dedeitscute-5865F2?style=for-the-badge&logo=discord&logoColor=white
 [github-badge]: https://img.shields.io/badge/GitHub-ItsTheDede-181717?style=for-the-badge&logo=github&logoColor=white
-[email-badge]: https://img.shields.io/badge/Email-seu--email%40exemplo.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white
-[x-badge]: https://img.shields.io/badge/X-%40seu__usuario-000000?style=for-the-badge&logo=x&logoColor=white
-[insta-badge]: https://img.shields.io/badge/Instagram-%40seu__usuario-E4405F?style=for-the-badge&logo=instagram&logoColor=white
+[email-badge]: https://img.shields.io/badge/Email-dedeee.dev@gmail.com%40exemplo.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white
+[x-badge]: https://img.shields.io/badge/X-%40dedde076-000000?style=for-the-badge&logo=x&logoColor=white
+[insta-badge]: https://img.shields.io/badge/Instagram-%40dedeitscute-E4405F?style=for-the-badge&logo=instagram&logoColor=white
 
 [discord]: https://discord.com/users/dedeitscute
 [github]: https://github.com/ItsTheDede
