@@ -15,7 +15,6 @@
 
   - Atualmente estou no ensino profissional, mas pretendo seguir para o ensino superior e estudar Engenharia Informática.
   - Estou a aprender a programar e a desenvolver vários projetos no âmbito das minhas atividades escolares.
-    
----
+  - Tenho alguns projetos feitos, mas podem não estar públicos por motivos pessoais.
 
-
+    > Lembrando que, eu utilizo IA para aprender a desenvolver
