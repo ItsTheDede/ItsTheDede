@@ -12,13 +12,14 @@
 
 - Olá! Sou o **Dedeitscute** (mas podes chamar-me só **Dede**). Atualmente moro em Portugal, faço parte da comunidade furry e identifico-me como gay.
 
----
+    ``` Met a lot of people, but nobody feels like you ``` 💙🩵
 
 ## O que fazes?
 
 - Atualmente estou no ensino profissional, mas pretendo seguir para o ensino superior e estudar **Engenharia Informática**.
 - Estou a aprender a programar e a desenvolver vários projetos no âmbito das minhas atividades escolares.
 - Tenho alguns projetos concluídos, mas podem não estar públicos por motivos pessoais.
+
 
 ---
 
@@ -45,3 +46,6 @@
 [email]: mailto:dedeee.dev@gmail.com
 [x]: https://x.com/dedde076
 [insta]: https://instagram.com/dedeitscute
+
+                                                      [guns.lol](https://guns.lol/dedeitscute) | [PAP](https://itsthedede.github.io/ideiadeeesignaapapcomiaemhtml.github.io/)
+>                                                                    Yeah @everm4iva, I don't copy you
