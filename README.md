@@ -7,11 +7,21 @@
                                                 ╚═════╝ ╚══════╝╚═════╝ ╚══════╝
 ```
 ---
+
 ## Quem é o Dede?
 
   - Olá! Sou o Dedeitscute (mas podes chamar-me só Dede). Atualmente moro em Portugal, faço parte da comunidade furry e identifico-me como gay.
 
       > Se quiseres falar comigo e saber mais sobre mim, vem conversar comigo por discord: dedeitscute
+
+---
+
+## Linguagens mais utilizadas
+
+| Estatísticas do GitHub |
+| :---: |
+| ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=dark&hide_border=true) |
+---
 
 ## O que fazes?
 
@@ -21,10 +31,3 @@
 
 ---
 
-## Linguagens e Ferramentas
-
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,python,cs,git,vscode" />
-  </a>
-</p>
