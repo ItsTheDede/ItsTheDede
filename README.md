@@ -48,6 +48,6 @@
 [insta]: https://instagram.com/dedeitscute
 
 <div align="center">
-  [guns.lol](https://guns.lol/dedeitscute) | [PAP](https://itsthedede.github.io/ideiadeeesignaapapcomiaemhtml.github.io/)
+  (guns.lol)(https://guns.lol/dedeitscute) | (PAP)(https://itsthedede.github.io/ideiadeeesignaapapcomiaemhtml.github.io/)
   > Yeah @everm4iva, I don't copy you
 </div>
