@@ -6,10 +6,12 @@
                                                 ██████╔╝███████╗██████╔╝███████╗
                                                 ╚═════╝ ╚══════╝╚═════╝ ╚══════╝
 ```
-
+---
 ## Quem é o Dede?
 
   - Olá! Sou o Dedeitscute (mas podes chamar-me só Dede). Atualmente moro em Portugal, faço parte da comunidade furry e identifico-me como gay.
+
+      > Se quiseres falar comigo e saber mais sobre mim, vem conversar comigo por discord: dedeitscute
 
 ## O que fazes?
 
@@ -18,3 +20,6 @@
   - Tenho alguns projetos feitos, mas podem não estar públicos por motivos pessoais.
 
     > Lembrando que, eu utilizo IA para aprender a desenvolver
+
+---
+
