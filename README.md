@@ -17,10 +17,8 @@
 ---
 
 ## Linguagens mais utilizadas
+![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs?username=ItsTheDede&layout=compact&langs_count=9&theme=tokyonight&hide_border=true)
 
-| Estatísticas do GitHub |
-| :---: |
-| ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=dark&hide_border=true) |
 ---
 
 ## O que fazes?
