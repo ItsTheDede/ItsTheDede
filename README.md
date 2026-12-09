@@ -16,11 +16,6 @@
 
 ---
 
-## Linguagens mais utilizadas
-![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs?username=ItsTheDede&layout=compact&langs_count=9&theme=tokyonight&hide_border=true)
-
----
-
 ## O que fazes?
 
   - Atualmente estou no ensino profissional, mas pretendo seguir para o ensino superior e estudar Engenharia Informática.
@@ -29,3 +24,7 @@
 
 ---
 
+## Linguagens mais utilizadas
+![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs?username=ItsTheDede&layout=compact&langs_count=9&theme=tokyonight&hide_border=true)
+
+---
