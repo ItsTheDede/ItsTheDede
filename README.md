@@ -29,10 +29,13 @@
 
 ## Onde me contactar
 
-- **Discord:** `dedeitscute`
-- **GitHub:** [ItsTheDede](https://github.com/ItsTheDede)
-- **E-mail:** `dedeee.dev@gmail.com`
-- **X:** [@seu_usuario](https://x.com/dedde076)
-- **Instagram:** [@seu_usuario](https://instagram.com/dedeitscute)
+- 💬 **Discord:** `dedeitscute`
+- 🐙 **GitHub:** [ItsTheDede][github]
+- ✉️ **E-mail:** [seu-email@exemplo.com][email]
+- 🐦 **X:** [@seu_usuario][x]
+- 📸 **Instagram:** [@seu_usuario][insta]
 
----
+[github]: https://github.com/ItsTheDede
+[email]: mailto:dedeee.dev@gmail.com
+[x]: https://x.com/dedde076
+[insta]: https://instagram.com/dedeitscute
